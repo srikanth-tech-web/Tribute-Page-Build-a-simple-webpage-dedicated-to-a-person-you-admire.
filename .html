@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TDP Technical Documentation Page</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      display:flex;
+      background:#f4f4f4;
+    }
+
+    /* Navigation Bar */
+
+    nav{
+      width:250px;
+      height:100vh;
+      background:#f7d400;
+      position:fixed;
+      overflow:auto;
+      padding:20px;
+    }
+
+    nav h2{
+      text-align:center;
+      margin-bottom:20px;
+      color:#000;
+    }
+
+    nav a{
+      display:block;
+      text-decoration:none;
+      color:#000;
+      background:white;
+      padding:12px;
+      margin:10px 0;
+      border-radius:5px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      background:#000;
+      color:#fff;
+    }
+
+    /* Main Content */
+
+    main{
+      margin-left:270px;
+      padding:20px;
+      width:100%;
+    }
+
+    section{
+      background:white;
+      padding:20px;
+      margin-bottom:20px;
+      border-radius:10px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    section h2{
+      color:#c48b00;
+      margin-bottom:15px;
+    }
+
+    section img{
+      width:100%;
+      max-width:500px;
+      border-radius:10px;
+      margin-top:15px;
+    }
+
+    p{
+      line-height:1.6;
+      margin-top:10px;
+    }
+
+    /* Responsive */
+
+    @media(max-width:768px){
+
+      body{
+        flex-direction:column;
+      }
+
+      nav{
+        width:100%;
+        height:auto;
+        position:relative;
+      }
+
+      main{
+        margin-left:0;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+
+  <nav>
+    <h2>TDP Documentation</h2>
+
+    <a href="#about">About TDP</a>
+    <a href="#founder">Founder</a>
+    <a href="#ntr">Senior NTR</a>
+    <a href="#vision">Party Vision</a>
+    <a href="#leaders">Leaders</a>
+  </nav>
+
+  <!-- Main Content -->
+
+  <main>
+
+    <!-- About TDP -->
+
+    <section id="about">
+      <h2>About TDP</h2>
+
+      <p>
+        Telugu Desam Party (TDP) is a regional political party in Andhra Pradesh and Telangana.
+        It was established to protect Telugu people's self-respect and development.
+      </p>
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Telugu_Desam_Party_Flag.png" alt="TDP Flag">
+    </section>
+
+    <!-- Founder -->
+
+    <section id="founder">
+      <h2>Founder of TDP</h2>
+
+      <p>
+        The Telugu Desam Party was founded by Nandamuri Taraka Rama Rao (NTR) in 1982.
+        He was a famous actor and politician who became Chief Minister of Andhra Pradesh.
+      </p>
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/N._T._Rama_Rao.jpg" alt="NTR">
+    </section>
+
+    <!-- Senior NTR -->
+
+    <section id="ntr">
+      <h2>Senior NTR</h2>
+
+      <p>
+        Senior NTR was one of the greatest Telugu cinema actors and a legendary political leader.
+        He introduced many welfare schemes and worked for Telugu pride.
+      </p>
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/NTR.jpg" alt="Senior NTR">
+    </section>
+
+    <!-- Vision -->
+
+    <section id="vision">
+      <h2>Party Vision</h2>
+
+      <p>
+        TDP focuses on development, technology, education, agriculture, and welfare programs
+        for the people of Andhra Pradesh.
+      </p>
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Andhra_Pradesh_Secretariat.jpg" alt="Development">
+    </section>
+
+    <!-- Leaders -->
+
+    <section id="leaders">
+      <h2>Party Leaders</h2>
+
+      <p>
+        Many leaders contributed to the growth of TDP. The party continues to play an important
+        role in Andhra Pradesh politics.
+      </p>
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/N._Chandrababu_Naidu_in_2023.jpg" alt="Chandrababu Naidu">
+    </section>
+
+  </main>
+
+</body>
+</html>
